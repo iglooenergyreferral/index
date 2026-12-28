@@ -10,6 +10,7 @@
         gtag('config', 'G-2BWVFFMEKG');
     </script>
     <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
     <title>Octopus Energy FAQ</title>
     <meta name="description" content="Learn more about Octopus Energy and how to switch. Get the answers to your questions about Octopus Energy.">
     <meta name="keywords" content="Octopus, Energy, Referral, Code, Link">
@@ -58,6 +59,7 @@
     </style>
 </head>
 <body class="is-preload">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <!-- Wrapper -->
     <div id="wrapper">
         <!-- Header -->
@@ -71,14 +73,15 @@
                 </a>
             </div>
         </header>
-        <nav id="nav">
-            <ul>
+        <nav id="nav" aria-label="Main">
+            <button type="button" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
+            <ul id="nav-links">
                 <li><a href="index.html#intro" class="active">What is an Octopus Energy referral code?</a></li>
-                <li><a href="index.html#intro7">Signup</a></li>
-                <li><a href="index.html#intro8">Contact Us</a></li>
+                <li><a href="index.html#signup">Signup</a></li>
+                <li><a href="index.html#contact">Contact Us</a></li>
             </ul>
         </nav>
-        <div id="main">
+        <main id="main" tabindex="-1">
             <!-- Content -->
             <section id="content" class="main">
                              <h2>Everything You Need to Know About Octopus Energy</h2>
@@ -139,7 +142,7 @@
 
 <h2>Contacting Octopus Energy</h2>
 
-<p>Octopus Energy can be contacted by phone (0808 164 1088) or email (hello@octopus.energy). If you would like more information about how to contact Octopus Energy, you can visit their <a href="https://octopus.energy/contact-us/">contact page</a> on their website.</p>
+<p>Octopus Energy can be contacted by phone (0808 164 1088) or email (<!--email_off-->hello@octopus.energy<!--/email_off-->). If you would like more information about how to contact Octopus Energy, you can visit their <a href="https://octopus.energy/contact-us/">contact page</a> on their website.</p>
 
 
 
@@ -240,7 +243,7 @@
 
 
             </section>
-        </div>
+        </main>
         <!-- Footer -->
         <footer id="footer">
             <section>
@@ -253,13 +256,13 @@
                         <section>
                             <h2>We're on Social too!</h2>
                             <ul class="icons">
-                                <li><a href="https://twitter.com/octoenergyrefer" class="icon fa-twitter alt"><span class="label">Twitter</span></a></li>
+                                <li><a href="https://twitter.com/octoenergyrefer" class="icon fa-twitter alt" aria-label="Twitter"><span class="label">Twitter</span></a></li>
                             </ul>
                         </section>
                     </li>
                 </ul>
             </section>
-            <p class="copyright">&copy; Octopus Energy Referral 2026. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+            <p class="copyright">&copy; Octopus Energy Referral 2027. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
             <p class="copyright"><a href="privacypolicy.html">Privacy Policy</a>.</p>
         </footer>
     </div>

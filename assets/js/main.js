@@ -44,21 +44,49 @@
 						},
 					});
 
-			// Links.
-				var $nav_a = $nav.find('a');
+			// The links stay visible without JavaScript.
+				$nav.find('.menu-toggle').each(function() {
+					var toggle = this,
+						links = document.getElementById(toggle.getAttribute('aria-controls'));
+
+					function closeMenu() {
+						toggle.setAttribute('aria-expanded', 'false');
+					}
+
+					toggle.addEventListener('click', function() {
+						if (toggle.getAttribute('aria-expanded') === 'true') {
+							closeMenu();
+							return;
+						}
+
+						toggle.setAttribute('aria-expanded', 'true');
+						if (links.getBoundingClientRect().bottom > window.innerHeight)
+							$nav[0].scrollIntoView({ block: 'start', behavior: 'instant' });
+					});
+
+					$nav.on('click', 'a', closeMenu);
+					$nav.on('keydown', function(event) {
+						if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+							closeMenu();
+							toggle.focus();
+						}
+					});
+					$(document).on('click focusin', function(event) {
+						if (toggle.getAttribute('aria-expanded') === 'true' && !$nav[0].contains(event.target))
+							closeMenu();
+					});
+					window.matchMedia('(max-width: 736px)').onchange = closeMenu;
+					$nav.addClass('menu-ready');
+					toggle.hidden = false;
+				});
+
+			// Native fragment navigation preserves browser history and keyboard focus.
+				var $nav_a = $nav.find('a[href^="#"]');
 
 				$nav_a
-					.scrolly({
-						speed: 1000,
-						offset: function() { return $nav.height(); }
-					})
 					.on('click', function() {
 
 						var $this = $(this);
-
-						// External link? Bail.
-							if ($this.attr('href').charAt(0) != '#')
-								return;
 
 						// Deactivate all links.
 							$nav_a

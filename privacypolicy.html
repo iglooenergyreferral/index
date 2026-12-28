@@ -7,6 +7,7 @@
   <meta name="description" content="Privacy policy for OctopusReferral.energy, an independent Octopus Energy referral website." >
   <link rel="canonical" href="https://octopusreferral.energy/privacypolicy.html" >
   <link rel="stylesheet" href="assets/css/main.css" >
+  <link rel="stylesheet" href="assets/css/accessibility.css">
   <link rel="apple-touch-icon" sizes="57x57" href="/images/apple-icon-57x57.png" >
   <link rel="apple-touch-icon" sizes="72x72" href="/images/apple-icon-72x72.png" >
   <link rel="apple-touch-icon" sizes="76x76" href="/images/apple-icon-76x76.png" >
@@ -21,7 +22,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" >
   <link rel="manifest" href="/manifest.json" >
   <meta name="theme-color" content="#ffffff" >
-  <link rel="stylesheet" href="assets/css/noscript.css" media="print" >
+  <link rel="stylesheet" href="assets/css/noscript.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BWVFFMEKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -31,6 +32,7 @@
   </script>
 </head>
 <body class="is-preload">
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div id="wrapper">
     <header id="header" class="alt">
       <h1>Privacy Policy</h1>
@@ -39,8 +41,9 @@
       <p>Independent referrer website. Not operated by Octopus Energy.</p>
     </header>
 
-    <nav id="nav">
-      <ul>
+    <nav id="nav" aria-label="Main">
+      <button type="button" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
+      <ul id="nav-links">
         <li><a href="index.html">Referral code</a></li>
         <li><a href="about-the-referrer.html">About</a></li>
         <li><a href="howtoswitch.html">How to switch</a></li>
@@ -48,7 +51,7 @@
       </ul>
     </nav>
 
-    <div id="main">
+    <main id="main" tabindex="-1">
       <section class="main">
         <header class="major">
           <h2>Who we are</h2>
@@ -76,7 +79,7 @@
         <h2>Your choices</h2>
         <p>You can ask for your contact form message to be deleted once your referral query has been resolved. You can also avoid the form and contact Octopus Energy directly for account, billing, switching or tariff support.</p>
       </section>
-    </div>
+    </main>
 
     <footer id="footer">
       <section>
@@ -92,7 +95,7 @@
           <li><a href="whatisoctopusenergy.html">Octopus Energy FAQ</a></li>
         </ul>
       </section>
-      <p class="copyright">&copy; Octopus Energy Referral 2026. Independent referral website. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+      <p class="copyright">&copy; Octopus Energy Referral 2027. Independent referral website. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
     </footer>
   </div>
   <script src="assets/js/jquery.min.js"></script>

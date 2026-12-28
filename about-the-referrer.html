@@ -7,6 +7,7 @@
   <meta name="description" content="About the independent Octopus Energy referrer behind OctopusReferral.energy, including how the extra £25 payment works and what support is available.">
   <link rel="canonical" href="https://octopusreferral.energy/about-the-referrer.html">
   <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
   <link rel="apple-touch-icon" sizes="57x57" href="/images/apple-icon-57x57.png">
   <link rel="apple-touch-icon" sizes="72x72" href="/images/apple-icon-72x72.png">
   <link rel="apple-touch-icon" sizes="76x76" href="/images/apple-icon-76x76.png">
@@ -21,7 +22,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#ffffff">
-  <link rel="stylesheet" href="assets/css/noscript.css" media="print">
+  <link rel="stylesheet" href="assets/css/noscript.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BWVFFMEKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -31,6 +32,7 @@
   </script>
 </head>
 <body class="is-preload">
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div id="wrapper">
     <header id="header" class="alt">
       <h1>About the Referrer</h1>
@@ -40,8 +42,9 @@
       <p>Independent referrer website. Not operated by Octopus Energy.</p>
     </header>
 
-    <nav id="nav">
-      <ul>
+    <nav id="nav" aria-label="Main">
+      <button type="button" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
+      <ul id="nav-links">
         <li><a href="index.html">Referral code</a></li>
         <li><a href="index.html#eligibility">Eligibility</a></li>
         <li><a href="howtoswitch.html">How to switch</a></li>
@@ -50,7 +53,7 @@
       </ul>
     </nav>
 
-    <div id="main">
+    <main id="main" tabindex="-1">
       <section class="main">
         <header class="major">
           <h2>Who I am</h2>
@@ -104,7 +107,7 @@
         <p>Please compare the official Octopus quote with your current supplier and any other available tariffs. Check the standing charges, unit rates, estimated annual cost, direct debit amount, exit fees and whether the quote uses your actual annual kWh usage.</p>
         <p>For account-specific questions, billing issues, smart meter problems, complaints or tariff eligibility, contact Octopus Energy directly. This site is only here to explain the referral process and my extra payment offer.</p>
       </section>
-    </div>
+    </main>
 
     <footer id="footer">
       <section>
@@ -124,7 +127,7 @@
           <li><a href="privacypolicy.html">Privacy policy</a></li>
         </ul>
       </section>
-      <p class="copyright">&copy; Octopus Energy Referral 2026. Independent referral website. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+      <p class="copyright">&copy; Octopus Energy Referral 2027. Independent referral website. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
     </footer>
   </div>
   <script src="assets/js/jquery.min.js"></script>

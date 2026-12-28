@@ -7,6 +7,7 @@
   <meta name="description" content="Step-by-step guide to switching to Octopus Energy with a referral link, including what to check before signing up and when referral credit is paid." >
   <link rel="canonical" href="https://octopusreferral.energy/howtoswitch.html" >
   <link rel="stylesheet" href="assets/css/main.css" >
+  <link rel="stylesheet" href="assets/css/accessibility.css">
   <link rel="apple-touch-icon" sizes="57x57" href="/images/apple-icon-57x57.png" >
   <link rel="apple-touch-icon" sizes="72x72" href="/images/apple-icon-72x72.png" >
   <link rel="apple-touch-icon" sizes="76x76" href="/images/apple-icon-76x76.png" >
@@ -21,7 +22,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" >
   <link rel="manifest" href="/manifest.json" >
   <meta name="theme-color" content="#ffffff" >
-  <link rel="stylesheet" href="assets/css/noscript.css" media="print" >
+  <link rel="stylesheet" href="assets/css/noscript.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2BWVFFMEKG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -31,6 +32,7 @@
   </script>
 </head>
 <body class="is-preload">
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div id="wrapper">
     <header id="header" class="alt">
       <h1>How to Switch to Octopus Energy</h1>
@@ -40,8 +42,9 @@
       <p>Independent referrer website. Not operated by Octopus Energy.</p>
     </header>
 
-    <nav id="nav">
-      <ul>
+    <nav id="nav" aria-label="Main">
+      <button type="button" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
+      <ul id="nav-links">
         <li><a href="index.html">Referral code</a></li>
         <li><a href="index.html#eligibility">Eligibility</a></li>
         <li><a href="about-the-referrer.html">About</a></li>
@@ -50,7 +53,7 @@
       </ul>
     </nav>
 
-    <div id="main">
+    <main id="main" tabindex="-1">
       <section class="main special">
         <header class="major">
           <h2>Switching checklist</h2>
@@ -92,7 +95,7 @@
         <p>Once your qualifying switch has been confirmed, contact me through the form on the homepage. I only need enough information to match the referral and arrange the extra £25. Do not send bank details, meter numbers, login details or a full bill.</p>
         <p>If the referral credit does not appear, contact Octopus directly because they control the customer account and credit application.</p>
       </section>
-    </div>
+    </main>
 
     <footer id="footer">
       <section>
@@ -112,7 +115,7 @@
           <li><a href="privacypolicy.html">Privacy policy</a></li>
         </ul>
       </section>
-      <p class="copyright">&copy; Octopus Energy Referral 2026. Independent referral website. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+      <p class="copyright">&copy; Octopus Energy Referral 2027. Independent referral website. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
     </footer>
   </div>
   <script src="assets/js/jquery.min.js"></script>

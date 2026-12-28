@@ -1,0 +1,114 @@
+/* Keyboard navigation and anchor targets below the sticky navigation. */
+.skip-link {
+    position: fixed;
+    top: .5rem;
+    left: .5rem;
+    z-index: 10001;
+    padding: .5em 1em;
+    border-radius: .5em;
+    background: white;
+    transform: translateY(-160%);
+}
+.skip-link:focus {
+    color: #483a70;
+    transform: none;
+}
+
+#main, #main section[id], #signup {
+    scroll-margin-top: 4.5em;
+}
+
+a:focus-visible, button:focus-visible, #main input:focus-visible,
+#main textarea:focus-visible, #terms:focus-visible + label::before {
+    outline: 3px solid #483a70;
+    outline-offset: 3px;
+}
+#header a:focus-visible, #footer a:focus-visible {
+    outline-color: white;
+}
+#main form ::placeholder {
+    color: #606060 !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #header.alt > *, #nav, #nav ul li, #nav ul li a {
+        transition: none;
+    }
+}
+
+/* Avoid a second row over the destination on narrow tablets. */
+@media screen and (min-width: 737px) and (max-width: 900px) {
+    #nav ul li, #nav.alt ul li { margin: 0 .1em; }
+    #nav ul li a { padding-inline: .5em; }
+    #signup { scroll-margin-top: 6em; }
+}
+
+/* Keep the links available even when scripts are disabled. */
+#nav .menu-toggle { display: none; }
+@media screen and (max-width: 736px) {
+    #nav, #nav.alt {
+        display: block;
+        position: relative;
+        width: 100%;
+        max-width: none;
+        padding: .25em;
+        background: #f7f7f7;
+    }
+    #nav.menu-ready {
+        position: sticky;
+        top: 0;
+        z-index: 10000;
+    }
+    #nav .menu-toggle:not([hidden]) {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        gap: .6em;
+        width: 100%;
+        min-height: 44px;
+        font: inherit;
+        font-weight: 400;
+        color: #483a70 !important;
+        box-shadow: none;
+    }
+    #nav .menu-toggle::after {
+        content: "";
+        width: .5em;
+        height: .5em;
+        border: solid currentColor;
+        border-width: 0 2px 2px 0;
+        transform: translateY(-.1em) rotate(45deg);
+    }
+    #nav .menu-toggle[aria-expanded="true"]::after {
+        transform: translateY(.15em) rotate(225deg);
+    }
+    #nav.menu-ready [aria-expanded="false"] + ul { display: none; }
+    #nav.menu-ready ul {
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 100%;
+        max-height: calc(90vh - 4em);
+        overflow-y: auto;
+        padding: 0 .5em .5em;
+        background: #f7f7f7;
+        border-radius: 0 0 .5em .5em;
+        box-shadow: 0 .5em .75em rgba(0,0,0,.12);
+    }
+    #nav ul li, #nav.alt ul li {
+        display: block;
+        margin: 0;
+    }
+    #nav ul li a, #nav.alt ul li a {
+        display: block;
+        height: auto;
+        min-height: 44px;
+        padding: .65em .5em;
+        font-size: 1em;
+        line-height: 1.5;
+    }
+    #nav :focus-visible { outline-offset: -3px; }
+}
